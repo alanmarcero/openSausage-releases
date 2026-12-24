@@ -19,10 +19,10 @@ The global `Algorithm` selector switches processing across all four modules at o
 
 | Algorithm | Sausage | Space | Rise | Width |
 | --- | --- | --- | --- | --- |
-| `Classic` | Tanh saturation + compression | Comb + Schroeder reverb | Dual-head Hann pitch shift | Paired stereo delays |
-| `Velvet` | ADAA soft saturation | Dark Householder FDN hall | 4-grain smooth Hann rise | Allpass decorrelation |
-| `Punch` | ADAA hard-clip saturation | Tight comb room | Fast triangular rise | 250 Hz high-passed bass-safe width |
-| `Prism` | ADAA sine wavefolder | Bright Hadamard FDN hall | Feedback multi-grain rise | LFO-modulated stereo width |
+| `Classic` | Tanh saturation + compression | 8-line FDN reverb | WSOLA pitch shift | Paired stereo delays |
+| `Velvet` | ADAA soft saturation | Dark 8-line FDN hall | WSOLA rise with long fades | Allpass decorrelation |
+| `Punch` | ADAA hard-clip saturation | Tight 8-line FDN room | WSOLA rise with short fades | 250 Hz high-passed bass-safe width |
+| `Prism` | ADAA sine wavefolder | Bright 8-line FDN hall | WSOLA rise with filtered cross-channel feedback | LFO-modulated stereo width |
 
 Supports mono and stereo layouts with a fixed 87-sample latency. Includes 48 factory recipes across 7 genres (Uplifting, Rolling, Progressive, Psy, Tech, Bass & Breaks, and Classic), searchable user presets with favorites under `Documents/Alan Marcero/openSausage/Presets`, input/output meters, Undo/Redo, A/B compare (`Copy A to B`, `Copy B to A`), right-click `Lock Param`, right-click MIDI CC (0-127) mapping, and a resizable window.
 
