@@ -24,7 +24,7 @@ The global `Algorithm` selector switches processing across all four modules at o
 | `Punch` | ADAA hard-clip saturation | Tight 8-line FDN room | WSOLA rise with short fades | 250 Hz high-passed bass-safe width |
 | `Prism` | ADAA sine wavefolder | Bright 8-line FDN hall | WSOLA rise with filtered cross-channel feedback | LFO-modulated stereo width |
 
-Supports mono and stereo layouts with a fixed 87-sample latency. Includes 48 factory recipes across 7 genres (Uplifting, Rolling, Progressive, Psy, Tech, Bass & Breaks, and Classic), searchable user presets with favorites under `Documents/Alan Marcero/openSausage/Presets`, input/output meters, Undo/Redo, A/B compare (`Copy A to B`, `Copy B to A`), right-click `Lock Param`, right-click MIDI CC (0-127) mapping, and a resizable window.
+Supports mono and stereo layouts with a fixed 174-sample latency. Includes 48 factory recipes across 7 genres (Uplifting, Rolling, Progressive, Psy, Tech, Bass & Breaks, and Classic), searchable user presets with favorites under `Documents/Alan Marcero/openSausage/Presets`, input/output meters, Undo/Redo, A/B compare (`Copy A to B`, `Copy B to A`), right-click `Lock Param`, right-click MIDI CC (0-127) mapping, and a resizable window.
 
 ## Screenshots
 
